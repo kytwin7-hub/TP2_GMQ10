@@ -1,0 +1,3 @@
+﻿seuil_m,px_brut,px_sans_batiments,px_final,surface_finale_km2_plan,surface_finale_km2_geod,H_med,H_moy,H_p90,H_p99,H_max,somme_H_m,NDVI_med,NDVI_p10
+2.0,9271029,8297806,8225744,32.903,31.903,11.69,11.67,19.88,24.42,93.68,95963088.0,0.841,0.485
+3.0,8626087,7688539,7620937,30.484,29.557,12.44,12.39,20.09,24.54,93.68,94460120.0,0.849,0.506

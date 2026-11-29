@@ -1,0 +1,3 @@
+﻿couche,scr_source,scr_dem,meme_scr,resolution_source_m,resolution_dem_m,origine_source_x,origine_source_y,origine_dem_x,origine_dem_y,decalage_x_m,decalage_y_m,methode,note
+Landcover 2020,EPSG:3979,EPSG:3979,oui,30.0,2.0,1789920.0,-69510.0,1789932.0,-69512.0,-12.0,2.0,plus proche voisin (aucune moyenne),"Décalage d'origine dans le même SCR, pas une erreur de pixel. L'incertitude de position reste de l'ordre de la demi-maille source (15 m pour 30 m)."
+NDVI 2020 (ndvi_b),EPSG:32619,EPSG:3979,non,30.0,2.0,,,1789932.0,-69512.0,,,plus proche voisin (aucune moyenne),SCR différent du DEM : le décalage d'origine XY n'est pas comparable. La couche est reprojetée sur la grille du DEM par plus proche voisin.

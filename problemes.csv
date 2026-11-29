@@ -1,0 +1,29 @@
+﻿fichier,source,regle,gravite,detail
+buildings_b.gpkg,buildings.zip/buildings/buildings_b.gpkg,Étendue décalée,bloquant,"Décalage par rapport à 2 fichier(s) de la famille : gauche -71994 m, haut -32155 m (EPSG:3979)"
+buildings_d.gpkg,buildings.zip/buildings/buildings_d.gpkg,SCR absent,bloquant,Aucun système de coordonnées
+ndvi_a.tif,ndvi.zip/ndvi/ndvi_a.tif,"Valeurs hors de [-1, 1]",bloquant,"min = -7.9999, max = 7.9976"
+ndvi_c.tif,ndvi.zip/ndvi/ndvi_c.tif,Étendue décalée,bloquant,"Décalage par rapport à 3 fichier(s) de la famille : gauche +1639 m, haut +31 m (EPSG:3979)"
+ndvi_d.tif,ndvi.zip/ndvi/ndvi_d.tif,"Valeurs hors de [-1, 1]",bloquant,"min = -9999.0000, max = 1.0000"
+roads_a.gpkg,roads.zip/roads/roads_a.gpkg,Géométries vides ou nulles,bloquant,8900 sur 8900 entités
+roads_c.gpkg,roads.zip/roads/roads_c.gpkg,Couche vide,bloquant,0 entité
+AireAmenagee_-7735457449377624966.gpkg,AireAmenagee_-7735457449377624966.gpkg,Géométries en double,à corriger,214 géométrie(s) identique(s) en double
+Arrondissement_-5179909302249146713.gpkg,Arrondissement_-5179909302249146713.gpkg,Géométries en double,à corriger,4 géométrie(s) identique(s) en double
+ndvi_c.tif,ndvi.zip/ndvi/ndvi_c.tif,Pixels identiques à un autre fichier,à corriger,Mêmes valeurs de pixels que ndvi_b.tif mais emprise différente (géoréférencement suspect : l'un des deux fichiers est mal calé)
+sentinel2_2015_sherbrooke.tif,sentinel2_2015_sherbrooke.tif,NoData non déclaré,à corriger,NoData non déclaré alors que 41.3 % des pixels sont vides (NaN ou valeur sentinelle)
+sentinel2_2020_sherbrooke.tif,sentinel2_2020_sherbrooke.tif,NoData non déclaré,à corriger,NoData non déclaré alors que 39.3 % des pixels sont vides (NaN ou valeur sentinelle)
+sentinel2_2025_sherbrooke.tif,sentinel2_2025_sherbrooke.tif,NoData non déclaré,à corriger,NoData non déclaré alors que 39.0 % des pixels sont vides (NaN ou valeur sentinelle)
+(CRS de référence),EPSG:3979,Distorsion surfacique du SCR,à noter,Facteur d'échelle surfacique au centroïde = 1.03133 ; surface planimétrique = 60.70 km² ; surface vraie approximative = 58.85 km². Décision à prendre avant le calcul de volume.
+(tous les rasters),,Date d'acquisition absente,à noter,Aucune date dans l'étiquette TIFFTAG_DATETIME (29 fichiers) : cohérence temporelle impossible à vérifier avec ces métadonnées
+Adresse_6404330720535640132.csv,Adresse_6404330720535640132.csv,SCR non déclaré dans le CSV,à noter,CRS probable déduit des coordonnées : EPSG:3857 (à confirmer par la source)
+Adresse_6404330720535640132.csv,Adresse_6404330720535640132.csv,Valeurs manquantes dans la table,à noter,LIEN_VOIE: 50051; ORIENTATION: 63942
+AireAmenagee_-7735457449377624966.gpkg,AireAmenagee_-7735457449377624966.gpkg,CRS non adapté aux mesures,à noter,EPSG:3857 (Web Mercator) : reprojeter avant de mesurer des surfaces ou des distances
+Arrondissement_-5179909302249146713.gpkg,Arrondissement_-5179909302249146713.gpkg,CRS non adapté aux mesures,à noter,EPSG:3857 (Web Mercator) : reprojeter avant de mesurer des surfaces ou des distances
+BatimentService_-6942243527990433354.gpkg,BatimentService_-6942243527990433354.gpkg,CRS non adapté aux mesures,à noter,EPSG:3857 (Web Mercator) : reprojeter avant de mesurer des surfaces ou des distances
+PisteCyclable_-3355965445271470303.gpkg,PisteCyclable_-3355965445271470303.gpkg,CRS non adapté aux mesures,à noter,EPSG:3857 (Web Mercator) : reprojeter avant de mesurer des surfaces ou des distances
+PisteCyclable_-3355965445271470303.gpkg,PisteCyclable_-3355965445271470303.gpkg,Valeurs manquantes dans les attributs,à noter,NOM: 3
+landsat_summer2015_sherbrooke.tif,landsat_summer2015_sherbrooke.tif,Statistiques limitées à la bande 1,à noter,4 bandes : les min/max/moyenne décrivent seulement la bande 1
+landsat_summer2020_sherbrooke.tif,landsat_summer2020_sherbrooke.tif,Statistiques limitées à la bande 1,à noter,4 bandes : les min/max/moyenne décrivent seulement la bande 1
+ndvi_d.tif,ndvi.zip/ndvi/ndvi_d.tif,NoData non déclaré,à noter,Aucun NoData déclaré (à vérifier si des valeurs sentinelles existent)
+sentinel2_2015_sherbrooke.tif,sentinel2_2015_sherbrooke.tif,Statistiques limitées à la bande 1,à noter,4 bandes : les min/max/moyenne décrivent seulement la bande 1
+sentinel2_2020_sherbrooke.tif,sentinel2_2020_sherbrooke.tif,Statistiques limitées à la bande 1,à noter,4 bandes : les min/max/moyenne décrivent seulement la bande 1
+sentinel2_2025_sherbrooke.tif,sentinel2_2025_sherbrooke.tif,Statistiques limitées à la bande 1,à noter,4 bandes : les min/max/moyenne décrivent seulement la bande 1

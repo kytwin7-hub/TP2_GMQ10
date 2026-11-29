@@ -1,0 +1,7 @@
+﻿seuil_ndvi,px_retenus,surface_km2,part_du_masque_pct,statut
+0.0,8117699,32.471,98.7,seuil non adopté (documentation seulement)
+0.1,8083629,32.335,98.3,seuil non adopté (documentation seulement)
+0.2,7977229,31.909,97.0,seuil non adopté (documentation seulement)
+0.3,7838996,31.356,95.3,seuil non adopté (documentation seulement)
+0.4,7612681,30.451,92.5,seuil non adopté (documentation seulement)
+0.5,7236013,28.944,88.0,seuil non adopté (documentation seulement)

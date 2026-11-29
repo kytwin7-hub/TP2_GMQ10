@@ -1,0 +1,24 @@
+﻿controle,valeur,attendu,statut,detail
+Pixels NoData de H,12267639,12267639,conforme,"Le NoData est converti en NaN, jamais en zéro."
+NoData de H transformés en zéro,0,0,conforme,Contrôle explicite demandé.
+Pixels NoData du NDVI bilinéaire,4212294,non nul (zones hors couverture),information,Les NoData restent NaN et ne sont pas des zéros.
+Pixels sans classification (Landcover nodata = 0),32796,exclus du masque principal,conforme,Le code 0 est le NoData déclaré du Landcover ; il n'est pas une classe.
+Pixels d'empreintes de bâtiments,1006217,identique à la phase 3,conforme,Surface rasterisée : 4.025 km².
+Pixels de bâtiments dans le masque principal,0,0,conforme,"Exclusion des seules empreintes réelles, sans tampon."
+Pixels d'eau dans le masque principal,0,0,conforme,Hypothèse : classe 18 = eau.
+Pixels sans classification dans le masque principal,0,0,conforme,Les pixels sans classification sont exclus.
+Hauteur minimale du masque principal,3.000015,"> 3,000000 m",conforme,Le masque applique H > 3 m.
+Somme des volumes par pixel (référence float64),365926695.969,référence,information,Somme exacte utilisée pour le contrôle.
+Somme des volumes par cellule,365926695.969,365926695.969,conforme,Écart : 0.000000 m³ (8.144e-16 en relatif).
+Somme des volumes nominaux par cellule,377392184.441,377392184.441,conforme,Écart : 0.000000 m³.
+Écart avec une surface géodésique 2D exacte,-0.00076,"|écart| < 0,01 %",conforme,Volume 2D recalculé : 365929486.141 m³. Contrôle de l'approximation par ligne.
+Somme des pixels de végétation par cellule,7611896,7611896,conforme,Chaque pixel du masque est affecté à une seule cellule.
+Somme des pixels valides par cellule,15174754,15174754,conforme,Chaque pixel valide est affecté à une seule cellule.
+Somme des surfaces de végétation par cellule,29522263.882,29522263.882,conforme,Surface géodésique en m².
+Somme des statuts de cellules,44238,44238,conforme,Chaque cellule a un statut unique.
+Volumes négatifs,0,0,conforme,
+Surface moyenne d'un pixel,3.87839,"3,87 – 3,89 m²",conforme,"Surface géodésique moyenne ; nominale = 4,000 m²."
+Surface valide géodésique,58.8541,"≈ 58,855 km² (phase 3)",conforme,Contrôle indépendant de la surface des Nations.
+Volume total du scénario principal,365926696.0,"volume de canopée, pas de bois",information,"Unité : m³. H en m, surface en m²."
+Corrélation NDVI bilinéaire / plus proche voisin,0.972,proche de 1,information,Comparaison sur le masque principal. Le scénario principal n'utilise aucun seuil NDVI.
+Pixels du masque avec H > 30 m,1704,non écrêtés,information,Contribution au volume : 0.0592 %.

@@ -1,0 +1,10 @@
+﻿element,methode,valeur,unite,note
+Surface du pixel (nominale),4 m × 4 m dans EPSG:3979,4.0,m²,Valeur utilisée par défaut dans les SIG ; ne tient pas compte de la distorsion.
+Surface du pixel (géodésique),Surface géodésique du rectangle DEM / nombre de pixels,3.8784,m²,"Calcul sur l'ellipsoïde GRS80, sans choisir de facteur correctif."
+Facteur d'échelle surfacique (centroïde),pyproj.Proj.get_factors,1.03135,sans unité,"1,031 signifie que la surface planimétrique est ~3,1 % plus grande."
+Facteur d'échelle surfacique (min/max des coins),pyproj.Proj.get_factors,1.03077 – 1.03194,sans unité,Variation spatiale faible mais non nulle sur l'emprise.
+Surface des Nations (planimétrique),Aire dans EPSG:3979,60.699,km²,Valeur utilisée pour les comptages de pixels.
+Surface des Nations (géodésique),pyproj.Geod sur la géométrie en EPSG:4326,58.855,km²,Surface vraie de référence.
+Surface des Nations (UTM 19N),Aire dans EPSG:32619,58.884,km²,"Contrôle indépendant, proche de la valeur géodésique."
+Rectangle du DEM (planimétrique),Aire dans EPSG:3979,109.77,km²,Inclut les pixels NoData.
+Rectangle du DEM (géodésique),"pyproj.Geod, contour densifié",106.432,km²,Sert au calcul de la surface géodésique du pixel.

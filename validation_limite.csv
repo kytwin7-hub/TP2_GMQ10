@@ -1,0 +1,12 @@
+﻿controle,valeur,attendu,statut,detail
+Couche utilisée,Arrondissement_-5179909302249146713.gpkg / arrondissement,couche avec NUMERO et NOM,information,"La limite est identifiée par ses attributs, pas par sa taille."
+Nombre d'entités,8,8 (4 arrondissements x 2),information,
+SCR déclaré,EPSG:3857,SCR présent,conforme,
+Géométries vides,0,0,conforme,
+Géométries invalides,0,0,conforme,
+Unicité des arrondissements,"4 couples uniques, effectifs [2, 2, 2, 2]","4 couples, chacun répété 2 fois",conforme,Doublons attendus dans le fichier source.
+Correspondance NUMERO/NOM,1 = Arrondissement de Brompton–Rock Forest–Saint-Élie–Deauville | 2 = Arrondissement de Fleurimont | 3 = Arrondissement de Lennoxville | 4 = Arrondissement des Nations,NUMERO 4 = Arrondissement des Nations,information,
+NUMERO associé à Nations,4,4,conforme,
+Sélection NUMERO=4 ET NOM contient Nations,2,2 entités (doublon),conforme,
+Surface planimétrique (EPSG:3979),60.699 km²,60.699 km² (DEM valide),conforme,"Écart accepté : 0,05 km²."
+Emprise (EPSG:3979),"1789932, -80429 → 1799984, -69513",emprise du DEM du secteur 4,information,

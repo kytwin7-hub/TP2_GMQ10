@@ -1,0 +1,17 @@
+﻿chemin_relatif,nom,type,taille_mo
+Adresse_6404330720535640132.csv,Adresse_6404330720535640132.csv,table,7.05
+AireAmenagee_-7735457449377624966.gpkg,AireAmenagee_-7735457449377624966.gpkg,vecteur,0.9
+Arrondissement_-5179909302249146713.gpkg,Arrondissement_-5179909302249146713.gpkg,vecteur,0.34
+BatimentService_-6942243527990433354.gpkg,BatimentService_-6942243527990433354.gpkg,vecteur,0.12
+buildings.zip,buildings.zip,archive,20.95
+buildings_sherbrooke.gpkg,buildings_sherbrooke.gpkg,vecteur,9.47
+hrdem_2m.zip,hrdem_2m.zip,archive,406.42
+landcover.zip,landcover.zip,archive,0.27
+landsat_summer2015_sherbrooke.tif,landsat_summer2015_sherbrooke.tif,raster,5.14
+landsat_summer2020_sherbrooke.tif,landsat_summer2020_sherbrooke.tif,raster,4.81
+ndvi.zip,ndvi.zip,archive,5.13
+PisteCyclable_-3355965445271470303.gpkg,PisteCyclable_-3355965445271470303.gpkg,vecteur,0.78
+roads.zip,roads.zip,archive,0.6
+sentinel2_2015_sherbrooke.tif,sentinel2_2015_sherbrooke.tif,raster,48.32
+sentinel2_2020_sherbrooke.tif,sentinel2_2020_sherbrooke.tif,raster,49.82
+sentinel2_2025_sherbrooke.tif,sentinel2_2025_sherbrooke.tif,raster,49.94

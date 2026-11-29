@@ -1,0 +1,2 @@
+﻿origine,archive,fichier,chemin_relatif,nb_lignes,nb_colonnes,champs,champs_vides,doublons_lignes,colonnes_coordonnees,crs_probable,x_min,x_max,y_min,y_max,nb_points_dans_etude,pct_points_dans_etude,erreur
+fichier,,Adresse_6404330720535640132.csv,Adresse_6404330720535640132.csv,70912,11,"MUNICIPALITE, NO_CIVIQUE, TYPE_VOIE, LIEN_VOIE, NOM_VOIE, ORIENTATION, RUE, ADRESSE, OBJECTID, x, y",LIEN_VOIE: 50051; ORIENTATION: 63942,0,"x, y",EPSG:3857,-8027069.45,-7994026.91,5668919.51,5704330.45,29274,41.3,

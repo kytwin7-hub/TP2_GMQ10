@@ -1,0 +1,6 @@
+﻿version,role,scr,nb_entites,emprise_gauche,emprise_bas,emprise_droite,emprise_haut,nb_dans_zone,px_empreintes,surface_km2,H_med,H_moy,H_p90,dist_adresse_med_m,pct_dist_lt_10m,verdict
+buildings_sherbrooke.gpkg,référence candidate,EPSG:32619,44889,256358.8,5020845.7,280147.6,5045279.9,14970.0,1006217.0,4.025,6.81,7.38,11.83,0.0,87.8,aligné (recommandé)
+buildings_a.gpkg,variante archive,EPSG:32619,45395,256710.7,5021063.9,279600.7,5044931.5,22914.0,793451.0,3.174,2.08,4.59,13.35,10.33,49.0,décalé (H trop faible sur les empreintes)
+buildings_b.gpkg,variante archive,EPSG:32619,59255,179051.9,5019150.5,201840.0,5043240.4,0.0,,,,,,,,inutilisable (hors zone d'étude)
+buildings_c.gpkg,variante archive,EPSG:32619,59255,256710.7,5021063.9,279603.2,5044931.5,22914.0,793451.0,3.174,2.08,4.59,13.35,10.33,49.0,décalé (H trop faible sur les empreintes)
+buildings_d.gpkg,variante archive,absent,59255,179051.9,5019150.5,201840.0,5043240.4,,,,,,,,,inutilisable (SCR absent)

@@ -1,0 +1,15 @@
+﻿id,hypothese,impact,commentaire
+H1,"Légende du Landcover absente des métadonnées du fichier : les classes sont interprétées d'après la légende NALCMS 2020 (1 = forêt de conifères, 5 = forêt feuillue, 6 = forêt mixte, 8 = arbustaie, 10 = prairie, 14 = milieu humide, 15 = terres cultivées, 16 = terre nue, 17 = bâti, 18 = eau).",Élevé,Légende tirée de la documentation NALCMS 2020 ; à recouper avec la page officielle de Ressources naturelles Canada.
+H2,La classe 18 est traitée comme de l'eau et exclue du masque.,Moyen,Conforme à la légende NALCMS 2020 (18 = eau) ; cohérent avec un H médian ≈ 0.
+H3,ndvi_b correspond au NDVI Landsat 2020.,Moyen,"Cohérence constatée avec landsat_summer2020, sans date interne."
+H4,"Aucun seuil NDVI n'est adopté : la sensibilité est documentée de 0,0 à 0,5 mais le choix reste à valider.",Élevé,Aucune source fournie ne justifie un seuil NDVI précis : le choix doit être argumenté avant d'être retenu.
+H5,Les dates d'acquisition du DEM/DSM/DTM sont inconnues.,Élevé,Aucune date dans les métadonnées ; synchronisme avec 2020 non prouvé.
+H6,La date du Landcover 2020 est supposée d'après le nom du fichier.,Moyen,Pas de date interne fiable.
+H7,Le datum vertical est inconnu ; H = DSM - DTM annule un biais constant mais pas une éventuelle différence de datum.,Moyen,Aucune information de datum vertical.
+H8,"H > 2 m et H > 3 m sont des proxys de hauteur de végétation, non validés sur le terrain.",Élevé,"Le DSM mesure une surface, pas un tronc ou un houppier réel."
+H9,"La correction surfacique n'est pas tranchée : 4 m² nominal et 3,878 m² géodésique sont présentés côte à côte.",Élevé,Choix méthodologique à trancher et à justifier dans le rapport.
+H10,Les empreintes de bâtiments sont exclues sans buffer ; des artefacts de bord (2-3 m) peuvent subsister.,Moyen,"Seules les empreintes réelles sont exclues, sans zone tampon, pour ne pas retirer de végétation voisine."
+H11,Le Landcover 30 m et le NDVI 30 m sont rééchantillonnés à 2 m par plus proche voisin : l'incertitude de position reste de l'ordre de la maille source.,Moyen,Aucune moyenne de codes ; aucune interpolation inventée.
+H12,Aucune distinction arbre / arbuste / objet urbain n'est faite.,Élevé,"Le masque est un candidat végétation, pas une classification."
+H13,"Les hauteurs extrêmes (max ≈ 93,7 m) ne sont pas écrêtées.",Moyen,Un plafond devra être discuté avant le calcul final.
+H14,Le masque n'a pas été validé visuellement ni sur le terrain.,Élevé,Validation à prévoir avant toute publication.
